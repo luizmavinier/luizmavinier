@@ -1,4 +1,4 @@
-# Olá, eu sou o Mavinier 👋
+# Olá, me chamo Mavinier 👋
 
 Tecnólogo em Automação Industrial (IFCE), fundador e responsável técnico da
 **AutomaTIC Soluções** e instrutor técnico no **Senac Crato**, no Cariri cearense.
@@ -22,6 +22,7 @@ didáticos interativos.
 **Web 3D/RA:** A-Frame · AR.js
 
 ## 📚 Atualmente
+- Bacharelado em Sistemas de Informação (IFCE Crato)
 - Especialização em EaD na Educação Profissional e Tecnológica (IFCE)
 - Pós-graduação em IA na Estratégia dos Negócios (Senac)
 - Mestrado profissional PROFNIT (propriedade intelectual e transferência de tecnologia)
