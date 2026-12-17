@@ -25,9 +25,6 @@ didáticos interativos.
 
 ### 🌐 Web e Python
 
-**[ReservaCariri](https://github.com/luizmavinier/reservacariri)**  
-Aplicação web de reservas e gestão de restaurantes, com API em **FastAPI** e banco **MongoDB** (PyMongo). Feita na disciplina Algoritmos e Programação II do IFCE Campus Crato.
-
 **Conecta Senac** · _protótipo em desenvolvimento_  
 Portal web unificado com **IA** para docentes do Senac, que reúne num só lugar as plataformas usadas no dia a dia da docência. Projeto de estágio de Sistemas de Informação do IFCE, hoje em fase de testes. Repositório privado por enquanto.
 
@@ -46,11 +43,6 @@ Robô que segue objetos, projetado e montado como projeto escolar.
 
 **[Geoparque Sertão Monumental WebAR](https://geoparque.artecidade.com/)**  
 Acervo 3D fotorrealista de inselbergs do Sertão Central, com comparação em escala real e hotspots com áudio. Desenvolvido em equipe na Residência em Realidade Aumentada do iRede/UFC.
-
-### 🎓 Educação
-
-**Bancada didática de instalações elétricas**  
-Estação de aulas práticas com pinos banana de 4 mm, disjuntores, interruptores e sensores, criada para turmas do Senac.
 
 ## 📚 Atualmente
 - Bacharelado em Sistemas de Informação (IFCE Crato)
